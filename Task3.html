@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic-Tac-Toe</title>
+  <link rel="stylesheet" href="Task3.css">
+</head>
+<body>
+  <h1>Tic-Tac-Toe</h1>
+
+  <div class="question-container">
+    <div class="question-mark">?</div>
+    <div class="problem-popup">
+      <p>
+        <h3>Task 3</h3>
+        To build a tic-tac-toe web application, you can use HTML, CSS, 
+        and JavaScript. By implementing functions to handle user clicks, 
+        track game state, and check for winning conditions, you can create 
+        an interactive and engaging tic-tac-toe game. With these technologies 
+        and functionalities, users can play against each other or against an 
+        AI opponent, aiming to get three markers in a row to win the game.
+      </p>
+    </div>
+  </div>
+
+
+  <div id="mode-selection">
+    <button id="pvp">Player vs Player</button>
+    <button id="ai">Player vs AI</button>
+  </div>
+
+
+  <div id="game">
+    <div class="cell" data-index="0"></div>
+    <div class="cell" data-index="1"></div>
+    <div class="cell" data-index="2"></div>
+    <div class="cell" data-index="3"></div>
+    <div class="cell" data-index="4"></div>
+    <div class="cell" data-index="5"></div>
+    <div class="cell" data-index="6"></div>
+    <div class="cell" data-index="7"></div>
+    <div class="cell" data-index="8"></div>
+  </div>
+
+  <p id="status">Choose a mode to start!</p>
+
+
+  <div id="scoreboard">
+    <p>Player X: <span id="scoreX">0</span></p>
+    <p>Player O: <span id="scoreO">0</span></p>
+    <p>Draws: <span id="scoreDraw">0</span></p>
+  </div>
+
+  <button id="reset">Restart Game</button>
+
+  <script src="Task3.js"></script>
+</body>
+</html>
